@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "sunangunungjati",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "Nama": "Sunan Gunung Jati", "Longitude": 108.5400368, "Latitude": -6.671220844, "Kecamatan": "Gunungjati", "Kabupaten": "Cirebon", "Provinsi": "Jawa Barat" }, "geometry": { "type": "Point", "coordinates": [ 108.5400368, -6.671220844 ] } }
+]
+}

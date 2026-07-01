@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "s-muria",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "Nama": "Sunan Muria", "Longitude": 110.8989572, "Latitude": -6.666034894, "Kecamatan": "Dawe", "Kabupaten": "Kudus", "Provinsi": "Jawa Tengah" }, "geometry": { "type": "Point", "coordinates": [ 110.8989572, -6.666034894 ] } }
+]
+}

@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "s-ampel",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "Nama": "Sunan Ampel", "Longitude": 112.7425013, "Latitude": -7.229850018, "Kecamatan": "Semampir", "Kabupaten": "Surabaya", "Provinsi": "Jawa Timur" }, "geometry": { "type": "Point", "coordinates": [ 112.7425013, -7.229850018 ] } }
+]
+}

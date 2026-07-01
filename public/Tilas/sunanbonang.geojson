@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "sunanbonang",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "Nama": "Sunan Bonang", "Longitude": 112.0633202, "Latitude": -6.894741098, "Kecamatan": "Tuban", "Kabupaten": "Tuban", "Provinsi": "Jawa Timur" }, "geometry": { "type": "Point", "coordinates": [ 112.0633202, -6.894741098 ] } }
+]
+}

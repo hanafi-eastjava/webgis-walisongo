@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "sunankudusnew",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "Nama": "Sunan Kudus", "Longitude": 110.8328642, "Latitude": -6.804198576, "Kecamatan": "Kota Kudus", "Kabupaten": "Kudus", "Provinsi": "Jawa Tengah" }, "geometry": { "type": "Point", "coordinates": [ 110.8328642, -6.804198576 ] } }
+]
+}

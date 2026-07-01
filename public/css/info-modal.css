@@ -1,0 +1,126 @@
+/* Custom Control Tombol 'i' Leaflet */
+.leaflet-control-info {
+    background-color: #fff;
+    border: 2px solid rgba(0,0,0,0.2);
+    background-clip: padding-box;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 34px;
+    height: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: serif;
+    font-style: italic;
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+    text-decoration: none;
+    box-shadow: 0 1px 5px rgba(0,0,0,0.65);
+    transition: background-color 0.2s;
+}
+
+.leaflet-control-info:hover {
+    background-color: #f4f4f4;
+    color: #0227ca;
+    text-decoration: none;
+}
+
+/* Background Gelap Overlay */
+.info-modal-overlay {
+    display: none; /* Sembunyikan secara default */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    z-index: 9999; /* Memastikan modal berada paling depan */
+    justify-content: center;
+    align-items: center;
+}
+
+/* Tampilkan overlay saat class 'active' ditambahkan */
+.info-modal-overlay.active {
+    display: flex;
+}
+
+/* Kotak Modal Utama */
+.info-modal-content {
+    background: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    width: 90%;
+    max-width: 500px;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+    font-family: Arial, sans-serif;
+    position: relative;
+}
+
+.info-modal-header h2 {
+    margin-top: 0;
+    color: #333;
+    font-size: 24px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+/* Penyesuaian Logo/Gambar jika ada */
+.info-modal-logo {
+    max-width: 150px;
+    margin-bottom: 15px;
+}
+
+.info-modal-body p {
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+/* Bagian Checkbox */
+.info-modal-checkbox {
+    margin: 20px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-weight: bold;
+}
+
+.info-modal-checkbox input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+
+.info-modal-checkbox label {
+    font-size: 14px;
+    color: #333;
+    cursor: pointer;
+    user-select: none;
+}
+
+/* Tombol Tutup */
+.btn-tutup {
+    background-color: #1439a0; /* Warna hijau mirip BPS */
+    color: white;
+    border: none;
+    padding: 10px 30px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.btn-tutup:hover {
+    background-color: #0c2c83;
+}
+
+/* State tombol jika checkbox belum dicentang */
+.btn-tutup:disabled {
+    background-color: #cccccc;
+    cursor: not-allowed;
+}

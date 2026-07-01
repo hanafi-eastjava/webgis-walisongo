@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "sunandrajat",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "Nama": "Sunan Drajat", "Longitude": 112.3892526, "Latitude": -6.884395661, "Kecamatan": "Paciran", "Kabupaten": "Lamongan", "Provinsi": "Jawa Timur" }, "geometry": { "type": "Point", "coordinates": [ 112.3892526, -6.884395661 ] } }
+]
+}

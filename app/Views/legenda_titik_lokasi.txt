@@ -1,0 +1,10 @@
+                <div class="legend-section-title">Titik Lokasi</div>
+                <div class="legend-item">
+                    <div class="legend-icon" style="background-image: url('<?= base_url('marker/tilas.png') ?>');"></div>
+                    <span class="legend-text">Napak Tilas</span>
+                </div>
+
+                <div class="legend-item">
+                    <div class="legend-icon" style="background-image: url('<?= base_url('marker/petilasan.png') ?>');"></div>
+                    <span class="legend-text">Lokasi Dalam Radius</span>
+                </div>
